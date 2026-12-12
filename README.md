@@ -60,9 +60,6 @@ The supplied HEX image is available at `Firmware/STM32_Robotic_Safety.hex` and c
 
 The STM32CubeMX configuration is included as an `.ioc` file.
 
-## Tests
-
-Unit tests for the controller logic are in `Tests/unit`. See `Tests/unit/run.ps1` for the test runner.
 
 ## Limitations
 
