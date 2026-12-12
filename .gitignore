@@ -1,0 +1,11 @@
+/Firmware/Debug/
+/Firmware/Release/
+/Firmware/Build/
+/Tests/Build/
+/.build/
+/.metadata/
+*.user
+*.stackdump
+/Firmware/*.launch
+/Firmware/.settings/stm32cubeide.project.prefs
+/Firmware/.metadata/

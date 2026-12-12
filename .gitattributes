@@ -1,0 +1,10 @@
+* text=auto
+*.bat text eol=crlf
+*.sh text eol=lf
+*.svg text eol=lf
+*.png binary
+*.bin binary
+*.elf binary
+# Preserve the released image and the custom OLED source bytes.
+Firmware/STM32_Robotic_Safety.hex -text
+Firmware/Application/Platform/oled.c -text
